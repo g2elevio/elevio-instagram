@@ -1,0 +1,12 @@
+{
+  "formato": "carrossel",
+  "tema": "claro",
+  "rodape_cta": "Link na bio",
+  "slides": [
+    {"tipo": "frase", "kicker": "Opinião impopular de quem vende automação", "texto": "Nem todo negócio *precisa de um robô* no WhatsApp."},
+    {"tipo": "item", "titulo": "Talvez você não precise se:", "pontos": ["Recebe poucas mensagens por dia e responde rápido", "Cada venda é única e pede conversa longa", "O cliente quer falar com você, não com a empresa"]},
+    {"tipo": "item", "titulo": "Talvez precise se:", "pontos": ["Responde as mesmas perguntas o dia todo", "Perde mensagem fora do horário", "Mais de uma pessoa atende o mesmo número"]},
+    {"tipo": "frase", "texto": "Às vezes a solução é uma *resposta rápida* bem escrita. E ela é de graça.", "autor": "O resto a gente conversa."},
+    {"tipo": "cta", "pre": "Não sabe de que lado está?", "titulo": "A gente diz *com sinceridade.*", "texto": "Diagnóstico gratuito. Se não precisar, a gente fala.", "botao": "Peça seu diagnóstico →"}
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "formato": "carrossel",
+  "tema": "claro",
+  "rodape_cta": "Comenta quantos acertou",
+  "slides": [
+    {"tipo": "capa", "kicker": "Teste de 30 segundos", "titulo": "Seu WhatsApp *vende ou espanta?*", "subtitulo": "3 perguntas. Responda de cabeça antes de arrastar."},
+    {"tipo": "quiz", "kicker": "Pergunta 1", "titulo": "Um cliente chama às 22h perguntando o preço. O que acontece?", "alternativas": ["Ele recebe resposta na manhã seguinte", "Ele recebe uma resposta automática com o horário", "Ele recebe o preço na hora"]},
+    {"tipo": "quiz", "kicker": "Pergunta 2", "titulo": "Duas pessoas da equipe respondem o mesmo cliente. Vocês percebem?", "alternativas": ["Só quando o cliente reclama", "Às vezes, olhando o celular", "Sim, cada conversa tem um responsável"]},
+    {"tipo": "quiz", "kicker": "Pergunta 3", "titulo": "Você sabe de onde veio o último cliente que fechou?", "alternativas": ["Não faço ideia", "Acho que foi do Instagram", "Sei: a origem fica marcada no contato"]},
+    {"tipo": "frase", "kicker": "Resultado", "texto": "Mais *C* do que A? Seu WhatsApp trabalha a seu favor.", "autor": "Muitos A? Cada A é um ponto onde cliente pode escapar sem você ver."},
+    {"tipo": "cta", "pre": "Quer transformar os A em C?", "titulo": "A gente olha *com você.*", "texto": "Diagnóstico gratuito pelo link da bio.", "botao": "Peça seu diagnóstico →"}
+  ]
+}
