@@ -6,9 +6,9 @@ Pipeline para gerar os posts da Elevio em código. Pesquisa e arquitetura no vau
 - `calendario/`: um YAML por período, com dia, hora, formato, tema, pasta, status e (nos reels) o carrossel de `reserva`.
 - `estoque.yaml`: carrosséis prontos sem data e fila de reels esperando narração. Fica fora de `calendario/`, então nunca é publicado direto.
 - `posts/<formato>-<tema>/`: um post por pasta, com `conteudo.json` (texto dos slides), `legenda.txt` e as imagens geradas (`slide-N.jpg`).
-- `templates/elevio.html`: identidade visual (cores, Manrope, logo). Tipos de slide: `capa`, `item`, `comparativo`, `cta`, `story`, `story-cta`. Destaque em gradiente com `*asteriscos*`.
+- `templates/elevio.html`: identidade visual (cores, Manrope, logo). Tipos de slide: `capa`, `item`, `comparativo`, `cta`, `story`, `story-cta`, `frase`, `chat`, `quiz` (e `"tema": "claro"` no post). Destaque em gradiente com `*asteriscos*`.
 - `render.mjs`: gera as imagens em JPEG (formato exigido pela API do Instagram).
-- `cadencia.md`: dia sim, dia não, alternando carrossel e reel.
+- `cadencia.md`: a cada 4 dias, alternando carrossel e reel.
 - `reel.mjs` + `templates/reel.html`: gera o `reel.mp4` (1080x1920, H.264 + AAC) a partir das cenas do `conteudo.json` (tipos `gancho`, `texto`, `lista`, `chat`, `cta`). Com `narracao.wav` na pasta, as cenas acompanham a voz; sem ela, sai uma prévia muda. Também gera `capa-previa.jpg`, usada como capa do reel.
 - `narrar.mjs` + `roteiro.mjs`: pede a narração ao VoiceStudio (sempre VoxCPM2). Ver `docs/voz-no-pc.md`.
 - `rotina-semanal.md`: prompt da tarefa do Claude que monta a semana toda quinta.

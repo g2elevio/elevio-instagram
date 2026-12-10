@@ -1,0 +1,55 @@
+# A cada 4 dias, alternando carrossel (12h) e reel (19h). Ver cadencia.md.
+# status: rascunho | revisar | aprovado | publicado | erro | descartado
+# Substitui o calendário de 30/11, que não foi aprovado a tempo.
+periodo: 2026-12-14 a 2027-01-03
+itens:
+  - data: 2026-12-14
+    hora: "12:00"
+    formato: carrossel
+    pilar: educacao
+    tema: "Teste: seu WhatsApp vende ou espanta? (quiz, tema claro)"
+    pasta: posts/carrossel-teste-whatsapp
+    status: revisar
+    publicacao: api
+  - data: 2026-12-18
+    hora: "19:00"
+    formato: reel
+    pilar: dor
+    tema: "Você sabe de onde veio o seu último cliente?"
+    pasta: posts/reel-origem-do-cliente
+    status: revisar
+    publicacao: api
+  - data: 2026-12-22
+    hora: "12:00"
+    formato: carrossel
+    pilar: dor
+    tema: "Conversas que todo dono de negócio já teve (humor, sem venda)"
+    pasta: posts/carrossel-conversas-de-todo-dia
+    status: revisar
+    publicacao: api
+  - data: 2026-12-26
+    hora: "19:00"
+    formato: reel
+    pilar: bastidores
+    tema: "O Instagram da Elevio se posta sozinho"
+    pasta: posts/reel-bastidor-automacao
+    status: revisar
+    publicacao: api
+  - data: 2026-12-30
+    hora: "12:00"
+    formato: carrossel
+    pilar: educacao
+    tema: "Nem todo negócio precisa de um robô no WhatsApp (opinião, tema claro)"
+    pasta: posts/carrossel-nem-todo-negocio-precisa-de-robo
+    status: revisar
+    publicacao: api
+  - data: 2027-01-03
+    hora: "19:00"
+    formato: reel
+    pilar: demonstracao
+    tema: "O cliente pediu algo que acabou (loja de exemplo)"
+    pasta: posts/reel-produto-em-falta
+    reserva: posts/carrossel-o-que-deu-errado
+    status: revisar
+    publicacao: api
+    pendencia: "Narração no VoiceStudio do PC"

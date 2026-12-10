@@ -1,0 +1,12 @@
+{
+  "formato": "carrossel",
+  "rodape_cta": "Link na bio",
+  "slides": [
+    {"tipo": "capa", "kicker": "Bastidores sem filtro", "titulo": "O que *deu errado* automatizando nosso Instagram", "subtitulo": "A gente vende automação. E a nossa também tropeçou."},
+    {"tipo": "item", "numero": "01", "titulo": "O agendador atrasava horas.", "texto": "O post marcado para o meio-dia saía no fim da tarde. Por um tempo, a gente publicou na mão.", "solucao": "*Lição:* teste o horário de verdade, não só se \"funciona\"."},
+    {"tipo": "item", "numero": "02", "titulo": "A voz de IA travava o computador.", "texto": "O modelo de narração precisava de mais memória do que a máquina liberava. Só rodou depois de um ajuste no Windows.", "solucao": "*Lição:* IA no próprio computador exige olhar o hardware antes."},
+    {"tipo": "item", "numero": "03", "titulo": "Ficamos 3 semanas sem postar.", "texto": "Tudo estava pronto, mas nada sai sem aprovação. E ninguém aprovou.", "solucao": "*Lição:* automação não substitui alguém olhando."},
+    {"tipo": "frase", "texto": "Automatizar não é *esquecer.* É decidir onde a pessoa ainda precisa estar.", "autor": "O que a gente leva para os projetos dos clientes."},
+    {"tipo": "cta", "pre": "Quer automatizar sem tropeçar nos mesmos lugares?", "titulo": "A gente *já caiu* por você.", "texto": "Diagnóstico gratuito e sem compromisso.", "botao": "Peça seu diagnóstico →"}
+  ]
+}

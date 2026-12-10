@@ -1,0 +1,76 @@
+{
+  "formato": "carrossel",
+  "rodape_cta": "Marca quem precisa ver isso",
+  "slides": [
+    {
+      "tipo": "capa",
+      "kicker": "Só quem atende sabe",
+      "titulo": "Conversas que *todo dono de negócio* já teve",
+      "subtitulo": "Se você riu de nervoso em alguma, a gente entende."
+    },
+    {
+      "tipo": "chat",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Quanto custa?",
+          "hora": "14:02"
+        },
+        {
+          "de": "eu",
+          "texto": "Oi! Qual produto você quer saber?",
+          "hora": "14:05"
+        }
+      ],
+      "nota": "O clássico \"quanto custa\" sem dizer o quê. E depois, só o visualizado."
+    },
+    {
+      "tipo": "chat",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Tá aberto?",
+          "hora": "23:47"
+        }
+      ],
+      "nota": "Ninguém responde. De manhã, ele já comprou em outro lugar."
+    },
+    {
+      "tipo": "chat",
+      "mensagens": [
+        {
+          "de": "eu",
+          "texto": "Segue o orçamento! Qualquer dúvida, me chama.",
+          "hora": "10:15"
+        },
+        {
+          "de": "cliente",
+          "texto": "Vou pensar e te falo",
+          "hora": "10:40"
+        }
+      ],
+      "nota": "Spoiler: ninguém lembrou de chamar de volta."
+    },
+    {
+      "tipo": "chat",
+      "mensagens": [
+        {
+          "de": "cliente",
+          "texto": "Já falei com a outra moça ontem",
+          "hora": "09:12"
+        },
+        {
+          "de": "eu",
+          "texto": "Qual moça?",
+          "hora": "09:20"
+        }
+      ],
+      "nota": "Quando três pessoas usam o mesmo celular e ninguém sabe quem falou o quê."
+    },
+    {
+      "tipo": "frase",
+      "texto": "Qual dessas *você recebeu hoje?*",
+      "autor": "Conta nos comentários. A gente lê todos."
+    }
+  ]
+}

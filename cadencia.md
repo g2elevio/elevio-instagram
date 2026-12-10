@@ -1,15 +1,25 @@
-# Cadência (a partir de 09/11/2026)
+# Cadência (a partir de 14/12/2026)
 
-**Um post a cada dois dias, alternando carrossel e reel.** Conta pequena: constância vale mais que volume, e o ritmo cabe no tempo de revisão e no PC da narração.
+**Um post a cada 4 dias (posta, fica 3 dias sem postar, posta no 5º), alternando carrossel e reel.** Pedido do usuário em 10/12/2026, no lugar do dia sim, dia não.
 
 | Dia | Formato | Hora | Pilar |
 | --- | --- | --- | --- |
-| Dia 1 | Carrossel | 12h | dor ou educação |
-| Dia 3 | Reel | 19h | demonstração ou bastidores |
-| Dia 5 | Carrossel | 12h | educação ou bastidores |
-| Dia 7 | Reel | 19h | dor ou demonstração |
+| Dia 1 | Carrossel | 12h |
+| Dia 5 | Reel | 19h |
+| Dia 9 | Carrossel | 12h |
+| Dia 13 | Reel | 19h |
 
-A sequência continua sem parar no fim de semana (ex.: 09/11 carrossel, 11/11 reel, 13/11 carrossel...). Como a semana tem 7 dias, o formato de cada dia da semana muda de uma semana para a outra.
+A sequência não para no fim de semana (ex.: 14/12 carrossel, 18/12 reel, 22/12 carrossel...).
+
+## Variedade (pedido de 10/12/2026)
+Evitar que todo post seja "problema, lista numerada, CTA de diagnóstico". Alternar entre formatos:
+- **Teste/quiz** (`quiz`): o seguidor responde de cabeça e comenta o resultado.
+- **Conversas** (`chat`): situações reais do dia a dia de quem atende, com humor; pode terminar sem venda, só com pergunta.
+- **Opinião** (`frase`): uma ideia forte, inclusive contrária ao óbvio ("nem todo negócio precisa de robô").
+- **Bastidores sem filtro**: o que deu errado de verdade e o que aprendemos (só fatos reais).
+- **Tema claro** (`"tema": "claro"`) em parte dos posts, para o feed não ficar todo igual.
+- CTA variado: diagnóstico em no máximo metade dos posts; nos outros, pergunta para comentar ou marcar alguém.
+- Não repetir o mesmo formato em dois posts seguidos.
 
 ## Estoque (`estoque.yaml`)
 - **Carrosséis** são produzidos antes, em lote, e ficam prontos no estoque (meta: 4 ou mais além dos já agendados).
